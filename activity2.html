@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>scope of variables</title>
+    </head>
+    <body>
+        <h2>a function can access variables defined inside a function</h2>
+        <button onclick="myfunction()">click</button>
+        <p id="demo"></p>
+        <p id="demo1"></p>
+        <p id="demo2"></p>
+        <script>
+            var p=10
+            function myfunction(){
+                var r=4
+                document.getElementById("demo").innerHTML=p*r
+            document.getElementById("demo2").innerHTML=r
+                
+            }
+            document.getElementById("demo1").innerHTML=p
+        </script>
+    </body>
+</html>
